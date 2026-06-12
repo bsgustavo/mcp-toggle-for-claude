@@ -1,0 +1,15 @@
+# Nunca commitar uma configuração do Claude Desktop ou seus backups (podem conter chaves de API/tokens)
+claude_desktop_config.json
+*.bak
+
+# Segredos locais / env
+.env
+*.local
+
+# Lixo de SO / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+.vs/
+.vscode/
+*.user
